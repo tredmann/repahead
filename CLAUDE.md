@@ -74,7 +74,7 @@ Cache invalidation is two-tier: `LISTING_TTL_SECONDS` controls how often Storage
 
 - `phpunit.xml` — test runner
 - `phpstan.neon` — level 8 over `app/`, `tests/`, `public/`
-- `rector.php` — code-quality / dead-code / early-return / type-declaration sets,
+- `rector.php` — code-quality / dead-code / type-declaration sets,
   with `RemoveUnusedPublicMethodParameterRector` and the closure-to-arrow
   rules deliberately skipped (they break PSR-15-shaped handlers and
   collapse readable multi-line closures)
